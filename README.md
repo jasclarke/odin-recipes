@@ -1,1 +1,1 @@
-# odin-recipes
+This is the first project of the Odin Project (TOP). The website demonstrates all the HTML knowledge gained to create a recipes website. 
